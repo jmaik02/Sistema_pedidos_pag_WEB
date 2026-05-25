@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solicitud de Página Web</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <img
+    src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png"
+    class="logo"
+    >
+
+    <h1>Solicitud de Página Web</h1>
+
+    <p class="subtitulo">
+        Sistema de registro de solicitudes web
+    </p>
+
+    <div class="formulario">
+
+        <input
+        type="text"
+        id="nombre"
+        placeholder="Nombre Completo"
+        >
+
+        <input
+        type="text"
+        id="ci"
+        placeholder="CI"
+        >
+
+        <input
+        type="email"
+        id="correo"
+        placeholder="Correo Electrónico"
+        >
+
+        <input
+        type="text"
+        id="celular"
+        placeholder="Celular"
+        >
+
+        <select id="tipo">
+
+            <option value="">
+                Seleccione Tipo
+            </option>
+
+            <option>
+                Sistema Web
+            </option>
+
+            <option>
+                Tienda Online
+            </option>
+
+        </select>
+
+        <textarea
+        id="descripcion"
+        placeholder="Descripción del proyecto"
+        ></textarea>
+
+        <button onclick="registrarSolicitud()">
+
+            Registrar Solicitud
+
+        </button>
+
+    </div>
+
+    <div id="mensaje"></div>
+
+    <div class="footer">
+
+        © 2026 Sistema Web - Juan Chipana
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

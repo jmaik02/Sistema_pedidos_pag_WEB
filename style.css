@@ -1,0 +1,287 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(
+        rgba(255,255,255,0.85),
+        rgba(255,255,255,0.85)
+    ),
+
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+}
+
+.container{
+
+    width:100%;
+    max-width:850px;
+
+    background:rgba(255,255,255,0.95);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.2);
+
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.logo{
+
+    width:120px;
+
+    display:block;
+
+    margin:0 auto 20px auto;
+}
+
+h1{
+
+    text-align:center;
+
+    color:#1e293b;
+
+    margin-bottom:10px;
+
+    font-size:38px;
+}
+
+.subtitulo{
+
+    text-align:center;
+
+    color:#64748b;
+
+    margin-bottom:30px;
+
+    font-size:18px;
+}
+
+.formulario{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+input,
+select,
+textarea{
+
+    padding:15px;
+
+    border-radius:12px;
+
+    border:1px solid #cbd5e1;
+
+    font-size:16px;
+
+    transition:0.3s;
+
+    background:#f8fafc;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    border:1px solid #2563eb;
+
+    outline:none;
+
+    box-shadow:0 0 10px rgba(37,99,235,0.2);
+}
+
+textarea{
+
+    resize:none;
+
+    height:120px;
+}
+
+button{
+
+    background:linear-gradient(
+        45deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color:white;
+
+    border:none;
+
+    padding:16px;
+
+    border-radius:12px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    font-weight:bold;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(37,99,235,0.3);
+}
+
+.resultado{
+
+    margin-top:40px;
+
+    text-align:center;
+}
+
+#qrcode{
+
+    margin:25px auto;
+
+    padding:20px;
+
+    background:white;
+
+    border-radius:20px;
+
+    width:240px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+table{
+
+    width:100%;
+
+    margin-top:25px;
+
+    border-collapse:collapse;
+
+    overflow:hidden;
+
+    border-radius:15px;
+}
+
+table tr:nth-child(even){
+
+    background:#f8fafc;
+}
+
+table td{
+
+    padding:15px;
+
+    border:1px solid #e2e8f0;
+
+    text-align:left;
+}
+
+table td:first-child{
+
+    font-weight:bold;
+
+    color:#1e293b;
+
+    width:35%;
+}
+
+#correoEnviar{
+
+    margin-top:25px;
+}
+
+.footer{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    color:#64748b;
+
+    font-size:14px;
+}
+.success{
+
+    margin-top:30px;
+
+    background:#dcfce7;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    color:#166534;
+
+    font-size:20px;
+
+    text-align:center;
+
+    animation:fadeIn 0.5s ease;
+}
+
+.btnWhatsapp{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    background:#25d366;
+
+    color:white;
+
+    padding:14px 25px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.btnWhatsapp:hover{
+
+    transform:scale(1.05);
+
+    background:#1ebe5d;
+}
